@@ -1,0 +1,14 @@
+
+--- Lire les deux fichiers
+
+--- Joindre les deux fichiers
+
+--- Calculer le nombre de jours d'absence
+
+--- Regrouper par employé et sommer
+
+--- Filter les employés concernés 
+	- total_absence > 15
+
+--- Ecrire le résultat 
+	- employes_a_surveiller (id_employe, nom, prenom, poste, total_absence)
